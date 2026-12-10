@@ -1,36 +1,49 @@
 # MediCore-AI
 
-Advanced AI-Powered Clinical Intelligence and Decision Support Platform.
+Advanced AI-Powered Clinical Intelligence
+and Decision Support Platform.
 
 ## Overview
 
-MediCore-AI is an AI-powered platform designed to process medical documents,
-extract structured clinical information, build patient histories, retrieve
-relevant medical evidence, and generate evidence-backed clinical intelligence
-reports for review by qualified healthcare professionals.
+MediCore-AI is an AI-powered platform designed
+to process medical documents, extract structured
+clinical information, build patient histories,
+retrieve relevant medical evidence, and generate
+evidence-backed clinical intelligence reports.
 
 ## Core Capabilities
 
-- Intelligent medical document processing
-- Clinical information extraction
-- Patient history intelligence
-- Advanced hybrid retrieval-augmented generation (RAG)
-- Agentic workflows using LangGraph
-- Medical knowledge graph
-- FHIR-compatible data representation
-- AI evaluation, traceability, and reliability
+- Intelligent Medical Document Processing
+- Clinical Information Extraction
+- Patient History Intelligence
+- Advanced Hybrid RAG
+- Agentic AI using LangGraph
+- Medical Knowledge Graph
+- FHIR-Compatible Data Representation
+- AI Evaluation and Reliability
+- Secure Backend Architecture
 
 ## Tech Stack
 
-The technology choices will be introduced as they become necessary. The planned
-stack includes Python, FastAPI, PostgreSQL, pgvector, SQLAlchemy, LangChain,
-LangGraph, Transformers, Streamlit, and Docker.
+- Python
+- FastAPI
+- PostgreSQL
+- pgvector
+- SQLAlchemy
+- LangChain
+- LangGraph
+- Transformers
+- Sentence Transformers
+- Streamlit
+- Docker
 
 ## Safety
 
-MediCore-AI is a clinical decision-support prototype. It does not replace
-qualified healthcare professionals and must not be used as an autonomous
-diagnostic or treatment system.
+MediCore-AI is a clinical decision-support
+prototype. It does not replace qualified
+healthcare professionals.
 
-Development should use synthetic patient data only. Do not commit real patient
-records, credentials, API keys, or other sensitive information.
+Development will use synthetic patient data.
+## Project Status
+
+Initial Setup Completed – Development Starting Soon
