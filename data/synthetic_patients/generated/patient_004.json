@@ -1,0 +1,21 @@
+
+{
+  "patient_id": "SYN-P004",
+  "is_synthetic": true,
+  "documents": [
+    {
+      "document_id": "DOC-P004-001",
+      "document_type": "patient_history",
+      "document_date": "2026-10-20",
+      "page_number": 1,
+      "source_text": "Patient History. Patient ID: SYN-P004. Record Date: 2026-10-20. Patient reports occasional headaches. Family medical history: Not documented. Allergy information: Not documented."
+    },
+    {
+      "document_id": "DOC-P004-002",
+      "document_type": "follow_up_note",
+      "document_date": "2026-10-25",
+      "page_number": 1,
+      "source_text": "Follow-up Note. Patient ID: SYN-P004. Date: 2026-10-25. Patient reports that headaches have reduced. No additional family history or allergy information was provided."
+    }
+  ]
+}

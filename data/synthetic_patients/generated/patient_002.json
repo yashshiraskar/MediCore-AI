@@ -1,0 +1,21 @@
+
+{
+  "patient_id": "SYN-P002",
+  "is_synthetic": true,
+  "documents": [
+    {
+      "document_id": "DOC-P002-001",
+      "document_type": "medication_list",
+      "document_date": "2026-10-10",
+      "page_number": 1,
+      "source_text": "Medication Record. Patient ID: SYN-P002. Date: 2026-10-10. Medication: ExampleDrug. Strength: 50 mg. Frequency: Once daily."
+    },
+    {
+      "document_id": "DOC-P002-002",
+      "document_type": "follow_up_note",
+      "document_date": "2026-10-15",
+      "page_number": 1,
+      "source_text": "Follow-up Note. Patient ID: SYN-P002. Date: 2026-10-15. Current medication recorded as ExampleDrug, 100 mg, once daily. Allergy information: Not documented."
+    }
+  ]
+}

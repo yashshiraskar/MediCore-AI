@@ -1,0 +1,49 @@
+
+{
+  "patient_id": "SYN-P004",
+  "is_ground_truth": true,
+  "expected_documents": [
+    {
+      "document_id": "DOC-P004-001",
+      "document_type": "patient_history",
+      "expected_extractions": {
+        "reported_symptoms": [
+          {
+            "symptom": "Headaches",
+            "frequency": "Occasional",
+            "source_quote": "Patient reports occasional headaches.",
+            "page_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "document_id": "DOC-P004-002",
+      "document_type": "follow_up_note",
+      "expected_extractions": {
+        "reported_symptoms": [
+          {
+            "symptom": "Headaches",
+            "status": "Reduced",
+            "source_quote": "Patient reports that headaches have reduced.",
+            "page_number": 1
+          }
+        ]
+      }
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "family_medical_history",
+      "status": "not_documented",
+      "document_id": "DOC-P004-001",
+      "source_quote": "Family medical history: Not documented."
+    },
+    {
+      "field": "allergy_information",
+      "status": "not_documented",
+      "document_id": "DOC-P004-001",
+      "source_quote": "Allergy information: Not documented."
+    }
+  ]
+}

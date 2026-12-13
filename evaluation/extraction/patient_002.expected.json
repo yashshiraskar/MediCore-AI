@@ -1,0 +1,45 @@
+
+{
+  "patient_id": "SYN-P002",
+  "is_ground_truth": true,
+  "expected_documents": [
+    {
+      "document_id": "DOC-P002-001",
+      "document_type": "medication_list",
+      "expected_extractions": {
+        "medications": [
+          {
+            "name": "ExampleDrug",
+            "strength": "50 mg",
+            "frequency": "Once daily",
+            "source_quote": "Medication: ExampleDrug. Strength: 50 mg. Frequency: Once daily.",
+            "page_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "document_id": "DOC-P002-002",
+      "document_type": "follow_up_note",
+      "expected_extractions": {
+        "medications": [
+          {
+            "name": "ExampleDrug",
+            "strength": "100 mg",
+            "frequency": "Once daily",
+            "source_quote": "Current medication recorded as ExampleDrug, 100 mg, once daily.",
+            "page_number": 1
+          }
+        ]
+      }
+    }
+  ],
+  "missing_information": [
+    {
+      "field": "allergy_information",
+      "status": "not_documented",
+      "document_id": "DOC-P002-002",
+      "source_quote": "Allergy information: Not documented."
+    }
+  ]
+}

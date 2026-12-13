@@ -1,0 +1,37 @@
+
+{
+  "patient_id": "SYN-P003",
+  "is_ground_truth": true,
+  "expected_documents": [
+    {
+      "document_id": "DOC-P003-001",
+      "document_type": "laboratory_report",
+      "expected_extractions": {
+        "laboratory_results": [
+          {
+            "test_name": "Glucose",
+            "value": 100,
+            "unit": "mg/dL",
+            "source_quote": "Test Name: Glucose. Result: 100 mg/dL.",
+            "page_number": 1
+          }
+        ]
+      }
+    },
+    {
+      "document_id": "DOC-P003-002",
+      "document_type": "laboratory_report",
+      "expected_extractions": {
+        "laboratory_results": [
+          {
+            "test_name": "Glucose",
+            "value": 5.6,
+            "unit": "mmol/L",
+            "source_quote": "Test Name: Glucose. Result: 5.6 mmol/L.",
+            "page_number": 1
+          }
+        ]
+      }
+    }
+  ]
+}

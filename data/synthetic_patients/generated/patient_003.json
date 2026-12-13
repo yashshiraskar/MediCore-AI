@@ -1,0 +1,21 @@
+
+{
+  "patient_id": "SYN-P003",
+  "is_synthetic": true,
+  "documents": [
+    {
+      "document_id": "DOC-P003-001",
+      "document_type": "laboratory_report",
+      "document_date": "2026-10-10",
+      "page_number": 1,
+      "source_text": "Laboratory Report. Patient ID: SYN-P003. Report Date: 2026-10-10. Test Name: Glucose. Result: 100 mg/dL."
+    },
+    {
+      "document_id": "DOC-P003-002",
+      "document_type": "laboratory_report",
+      "document_date": "2026-10-15",
+      "page_number": 1,
+      "source_text": "Laboratory Report. Patient ID: SYN-P003. Report Date: 2026-10-15. Test Name: Glucose. Result: 5.6 mmol/L."
+    }
+  ]
+}
