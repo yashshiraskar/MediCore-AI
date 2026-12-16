@@ -1,17 +1,14 @@
-# MediCore-AI
+# 🏥 MediCore-AI
 
-Advanced AI-Powered Clinical Intelligence
-and Decision Support Platform.
+**AI-Powered Clinical Intelligence and Decision Support Platform**
 
-## Overview
+## 📌 Overview
 
-MediCore-AI is an AI-powered platform designed
-to process medical documents, extract structured
-clinical information, build patient histories,
-retrieve relevant medical evidence, and generate
-evidence-backed clinical intelligence reports.
+MediCore-AI is an AI-powered clinical intelligence platform designed to process medical documents, extract structured clinical information, build patient histories, retrieve relevant medical evidence, and generate evidence-backed clinical intelligence reports.
 
-## Core Capabilities
+The goal is to develop a reliable, explainable, and evaluation-driven AI system that assists healthcare professionals in reviewing clinical information.
+
+## 🚀 Core Capabilities
 
 - Intelligent Medical Document Processing
 - Clinical Information Extraction
@@ -23,7 +20,7 @@ evidence-backed clinical intelligence reports.
 - AI Evaluation and Reliability
 - Secure Backend Architecture
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 - Python
 - FastAPI
@@ -37,19 +34,21 @@ evidence-backed clinical intelligence reports.
 - Streamlit
 - Docker
 
-## Safety
+## 🛡️ Safety and Responsible AI
 
-MediCore-AI is a clinical decision-support
-prototype. It does not replace qualified
-healthcare professionals.
+MediCore-AI is an educational clinical decision-support prototype.
 
-Development will use synthetic patient data.
+- It does not independently diagnose patients.
+- It does not prescribe medications.
+- It is designed to assist, not replace, qualified healthcare professionals.
+- Development and testing use synthetic patient data only.
 
-## Project Status
+## 📊 Project Status
 
 **Current Milestone: Synthetic Dataset Development**
 
-Completed:
+### ✅ Completed
+
 - Initial repository setup and GitHub integration.
 - Project diagnosis and failure-mode analysis.
 - Created 4 synthetic patient records.
@@ -58,16 +57,20 @@ Completed:
 - Implemented an automated dataset validation script.
 - Successfully validated all 4 patients (4/4 passed).
 
-In Progress:
+### 🔄 In Progress
+
 - Expanding the synthetic patient dataset.
 - Building labelled medical knowledge and retrieval datasets.
 - Preparing the baseline document processing and extraction pipeline.
 
-Planned:
+### 🔮 Planned
+
 - OCR and intelligent document processing.
 - Hybrid Retrieval-Augmented Generation (RAG).
 - LangGraph-based agentic workflows.
 - Clinical evidence-linked summaries and evaluation.
 - Production-ready backend and deployment.
+
+---
 
 **Note:** Advanced AI capabilities listed above are planned development goals, not yet implemented. The project uses synthetic patient data for development and testing.
