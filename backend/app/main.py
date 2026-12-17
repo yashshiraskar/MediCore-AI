@@ -1,6 +1,7 @@
 
 from fastapi import FastAPI
 
+# Initialize FastAPI application
 app = FastAPI(
     title="MediCore-AI",
     description="Clinical Document Intelligence and Decision Support API",
@@ -8,16 +9,18 @@ app = FastAPI(
 )
 
 
-@app.get("/")
-def root():
+# Root endpoint
+@app.get("/", tags=["General"])
+def root() -> dict[str, str]:
     return {
         "message": "Welcome to MediCore-AI API",
         "status": "running"
     }
 
 
-@app.get("/health")
-def health_check():
+# Health check endpoint
+@app.get("/health", tags=["Health"])
+def health_check() -> dict[str, str]:
     return {
         "status": "healthy",
         "application": "MediCore-AI",

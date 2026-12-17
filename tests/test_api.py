@@ -1,0 +1,31 @@
+
+from fastapi.testclient import TestClient
+
+from backend.app.main import app
+
+
+# Create a test client
+client = TestClient(app)
+
+
+def test_root_endpoint():
+    response = client.get("/")
+
+    assert response.status_code == 200
+
+    assert response.json() == {
+        "message": "Welcome to MediCore-AI API",
+        "status": "running"
+    }
+
+
+def test_health_endpoint():
+    response = client.get("/health")
+
+    assert response.status_code == 200
+
+    assert response.json() == {
+        "status": "healthy",
+        "application": "MediCore-AI",
+        "version": "0.1.0"
+    }
