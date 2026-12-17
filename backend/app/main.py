@@ -1,15 +1,17 @@
 
 from fastapi import FastAPI
 
-# Initialize FastAPI application
+from backend.app.core.config import settings
+
+
 app = FastAPI(
-    title="MediCore-AI",
+    title=settings.APP_NAME,
     description="Clinical Document Intelligence and Decision Support API",
-    version="0.1.0"
+    version=settings.APP_VERSION,
+    debug=settings.DEBUG
 )
 
 
-# Root endpoint
 @app.get("/", tags=["General"])
 def root() -> dict[str, str]:
     return {
@@ -18,11 +20,10 @@ def root() -> dict[str, str]:
     }
 
 
-# Health check endpoint
 @app.get("/health", tags=["Health"])
 def health_check() -> dict[str, str]:
     return {
         "status": "healthy",
-        "application": "MediCore-AI",
-        "version": "0.1.0"
+        "application": settings.APP_NAME,
+        "version": settings.APP_VERSION
     }
