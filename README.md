@@ -73,4 +73,4 @@ MediCore-AI is an educational clinical decision-support prototype.
 
 ---
 
-**Note:** Advanced AI capabilities listed above are planned development goals, not yet implemented. The project uses synthetic patient data for development and testing.
+**Note:** Advanced AI capabilities listed above are planned development goals, not yet implemented. The project uses synthetic patient data for development.
