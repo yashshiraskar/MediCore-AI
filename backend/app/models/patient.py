@@ -2,8 +2,7 @@
 from datetime import date, datetime
 
 from sqlalchemy import Date, DateTime, Integer, String, func
-from sqlalchemy.orm import Mapped, mapped_column
-
+from sqlalchemy.orm import Mapped, mapped_column, relationship
 from backend.app.database.base import Base
 
 
@@ -44,4 +43,9 @@ class Patient(Base):
         server_default=func.now(),
         onupdate=func.now(),
         nullable=False
+    )
+
+    documents: Mapped[list["Document"]] = relationship(
+    back_populates="patient",
+    cascade="all, delete-orphan"
     )
