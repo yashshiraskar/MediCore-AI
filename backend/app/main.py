@@ -1,4 +1,3 @@
-
 from fastapi import FastAPI
 
 from backend.app.core.config import settings
@@ -13,6 +12,11 @@ app = FastAPI(
     debug=settings.DEBUG
 )
 
+
+app.include_router(
+    patients_router,
+    prefix=settings.API_V1_PREFIX
+)
 
 app.include_router(
     documents_router,
