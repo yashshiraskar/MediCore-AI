@@ -1,3 +1,4 @@
+
 from pathlib import Path
 from uuid import uuid4
 
@@ -6,6 +7,7 @@ from sqlalchemy.orm import Session
 
 from backend.app.database.session import get_db
 from backend.app.models import Document, Patient
+from backend.app.services.pdf_extractor import extract_text_from_pdf
 
 
 router = APIRouter(
@@ -58,14 +60,17 @@ async def upload_document(
 
     file_path.write_bytes(file_content)
 
-    document = Document(
-        patient_id=patient_id,
-        file_name=Path(file.filename).name,
-        file_path=str(file_path),
-        file_type="application/pdf"
-    )
-
     try:
+        extracted_text = extract_text_from_pdf(str(file_path))
+
+        document = Document(
+            patient_id=patient_id,
+            file_name=Path(file.filename).name,
+            file_path=str(file_path),
+            file_type="application/pdf",
+            extracted_text=extracted_text
+        )
+
         db.add(document)
         db.commit()
         db.refresh(document)
@@ -73,18 +78,20 @@ async def upload_document(
     except Exception:
         db.rollback()
         file_path.unlink(missing_ok=True)
+
         raise HTTPException(
             status_code=500,
-            detail="Failed to save document"
+            detail="Failed to process and save document"
         )
 
     finally:
         await file.close()
 
     return {
-        "message": "Document uploaded successfully",
+        "message": "Document uploaded and processed successfully",
         "document_id": document.id,
         "patient_id": document.patient_id,
         "file_name": document.file_name,
-        "file_path": document.file_path
+        "file_path": document.file_path,
+        "extracted_text_length": len(extracted_text)
     }
